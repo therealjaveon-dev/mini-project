@@ -146,7 +146,7 @@ header {
   max-width: 540px;
 }
 
-.hero__desription {
+.hero__description {
   margin-left: 60px;
 }
 
@@ -269,7 +269,8 @@ textarea {
   margin-bottom: 24px;
   font-size: 20px;
   padding: 6px 12px;
-  width: 500px;
+  max-width: 500px;
+  width: 100%;
   border-radius: 6px;
 }
 
@@ -341,7 +342,7 @@ SMALLER SCREEN
     max-width: 500px;
   }
 
-  .hero__desription {
+  .hero__description {
     margin-left: 0;
   }
 
@@ -355,10 +356,5 @@ SMALLER SCREEN
 
   .section__description--wrapper {
     width: 100%;
-  }
-
-  input,
-  textarea {
-    width: 400px;
   }
 }
